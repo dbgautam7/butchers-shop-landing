@@ -1,91 +1,93 @@
-import React from "react";
+const contactMethods = [
+  {
+    title: "Phone",
+    value: "+977 9869794612",
+    href: "tel:+9779869794612",
+    description: "Call for same-day orders and availability.",
+  },
+  {
+    title: "Email",
+    value: "sushilghimire@gmail.com",
+    href: "mailto:sushilghimire@gmail.com",
+    description: "Use email for bulk requests and partnerships.",
+  },
+  {
+    title: "WhatsApp",
+    value: "Start a chat",
+    href: "https://wa.me/9779869794612",
+    description: "Send your cut preference and pickup time in minutes.",
+  },
+];
 
 const Contact = () => {
   return (
-    <section className="bg-indigo-600 text-white py-16 px-4">
-      <div className="max-w-4xl mx-auto text-center">
-        <h3 className="text-3xl font-bold mb-4">
-          Ready to Taste the Difference?
-        </h3>
-        <p className="text-indigo-100 leading-relaxed mb-8">
-          Contact us to place an order, ask a question, or simply learn more
-          about our premium selections. We&apos;re here to help you get the best
-          cuts for your next meal.
-        </p>
-      </div>
-      <div className="mt-8 flex flex-col md:flex-row items-start justify-center md:items-center space-y-6 md:space-y-0 md:space-x-12">
-        {/* Phone */}
-        <div className="flex items-center space-x-3">
-          <div className="p-3 rounded-full bg-indigo-500 text-white shadow-lg">
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              width="24"
-              height="24"
-              viewBox="0 0 24 24"
-              className="transition duration-300 transform hover:scale-140"
-            >
-              <path
-                fill="currentColor"
-                d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2q1.65.6 3.6.6c.6 0 1 .4 1 1V20c0 .6-.4 1-1 1c-9.4 0-17-7.6-17-17c0-.6.5-1 1-1h3.5c.6 0 1 .4 1 1q0 1.8.6 3.6c.1.3 0 .7-.2 1zM14 3c-.6 0-1 .4-1 1s.4 1 1 1s1-.4 1-1s-.4-1-1-1m3 0c-.6 0-1 .4-1 1s.4 1 1 1s1-.4 1-1s-.4-1-1-1m3 0c-.6 0-1 .4-1 1s.4 1 1 1s1-.4 1-1s-.4-1-1-1m-6 3c-.6 0-1 .4-1 1s.4 1 1 1s1-.4 1-1s-.4-1-1-1m3 0c-.6 0-1 .4-1 1s.4 1 1 1s1-.4 1-1s-.4-1-1-1m3 0c-.6 0-1 .4-1 1s.4 1 1 1s1-.4 1-1s-.4-1-1-1m-6 3c-.6 0-1 .4-1 1s.4 1 1 1s1-.4 1-1s-.4-1-1-1m3 0c-.6 0-1 .4-1 1s.4 1 1 1s1-.4 1-1s-.4-1-1-1m3 0c-.6 0-1 .4-1 1s.4 1 1 1s1-.4 1-1s-.4-1-1-1"
-              />
-            </svg>
-          </div>
-          <a
-            href="tel:+977 9869794612"
-            className="text-lg font-medium text-white transition-colors duration-300"
-          >
-            +977 9869794612
-          </a>
-        </div>
+    <section id="contact" className="pt-0">
+      <div className="site-shell">
+        <div className="contact-panel">
+          <div className="max-w-2xl">
+            <span className="eyebrow text-kicker-light">
+              contact and orders
+            </span>
+            <h2 className="section-title text-white">
+              Ready for today&apos;s order or planning the weekend menu?
+            </h2>
+            <p className="text-body-light mt-5 text-base leading-8">
+              Reach out with what you need, how you want it cut, and when you
+              want it ready. We&apos;ll help you sort the rest quickly.
+            </p>
 
-        {/* Email */}
-        <div className="flex items-center space-x-3">
-          <div className="p-3 rounded-full bg-indigo-500 text-white shadow-lg">
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              width="24"
-              height="24"
-              viewBox="0 0 24 24"
-              className="transition duration-300 transform hover:scale-140"
-            >
-              <path
-                fill="currentColor"
-                d="M13 19c0-.34.04-.67.09-1H4V8l8 5l8-5v5.09c.72.12 1.39.37 2 .72V6c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h9.09c-.05-.33-.09-.66-.09-1m7-13l-8 5l-8-5zm-2.25 16.16l-2.75-3L16.16 18l1.59 1.59L21.34 16l1.16 1.41z"
-              />
-            </svg>
+            <div className="mt-8 flex flex-col gap-4 sm:flex-row">
+              <a href="https://wa.me/9779869794612" className="button-primary">
+                Order on WhatsApp
+              </a>
+              <a href="tel:+9779869794612" className="button-secondary">
+                Speak to the shop
+              </a>
+            </div>
           </div>
-          <a
-            href="mailto:sushilghimire@gmail.com"
-            className="text-lg font-medium text-white transition-colors duration-300"
-          >
-            sushilghimire@gmail.com
-          </a>
-        </div>
 
-        {/* WhatsApp */}
-        <div className="flex items-center space-x-3">
-          <div className="p-3 rounded-full bg-indigo-500 text-white shadow-lg">
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              width="24"
-              height="24"
-              viewBox="0 0 24 24"
-              className="transition duration-300 transform hover:scale-140"
-            >
-              <path
-                fill="currentColor"
-                d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91c0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.23 8.23 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23c-1.48 0-2.93-.39-4.19-1.15l-.3-.17l-3.12.82l.83-3.04l-.2-.32a8.2 8.2 0 0 1-1.26-4.38c.01-4.54 3.7-8.24 8.25-8.24M8.53 7.33c-.16 0-.43.06-.66.31c-.22.25-.87.86-.87 2.07c0 1.22.89 2.39 1 2.56c.14.17 1.76 2.67 4.25 3.73c.59.27 1.05.42 1.41.53c.59.19 1.13.16 1.56.1c.48-.07 1.46-.6 1.67-1.18s.21-1.07.15-1.18c-.07-.1-.23-.16-.48-.27c-.25-.14-1.47-.74-1.69-.82c-.23-.08-.37-.12-.56.12c-.16.25-.64.81-.78.97c-.15.17-.29.19-.53.07c-.26-.13-1.06-.39-2-1.23c-.74-.66-1.23-1.47-1.38-1.72c-.12-.24-.01-.39.11-.5c.11-.11.27-.29.37-.44c.13-.14.17-.25.25-.41c.08-.17.04-.31-.02-.43c-.06-.11-.56-1.35-.77-1.84c-.2-.48-.4-.42-.56-.43c-.14 0-.3-.01-.47-.01"
-              />
-            </svg>
+          <div className="grid gap-4 md:grid-cols-3">
+            {contactMethods.map((method) => (
+              <a key={method.title} href={method.href} className="contact-card">
+                <p className="text-kicker-light text-xs uppercase tracking-[0.28em]">
+                  {method.title}
+                </p>
+                <h3 className="mt-3 text-xl font-semibold text-white">
+                  {method.value}
+                </h3>
+                <p className="text-body-light mt-3 text-sm leading-7">
+                  {method.description}
+                </p>
+              </a>
+            ))}
           </div>
-          <a
-            href="https://wa.me/9869794612"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-lg font-medium text-white transition-colors duration-300"
-          >
-            Chat with us on WhatsApp
-          </a>
+
+          <div className="grid gap-4 border-t border-white/10 pt-6 md:grid-cols-3">
+            <div>
+              <p className="text-meta-light text-xs uppercase tracking-[0.28em]">
+                hours
+              </p>
+              <p className="mt-2 text-lg font-semibold text-white">
+                7:00 AM - 8:00 PM daily
+              </p>
+            </div>
+            <div>
+              <p className="text-meta-light text-xs uppercase tracking-[0.28em]">
+                best for
+              </p>
+              <p className="mt-2 text-lg font-semibold text-white">
+                daily cooking, grills, and custom cuts
+              </p>
+            </div>
+            <div>
+              <p className="text-meta-light text-xs uppercase tracking-[0.28em]">
+                response time
+              </p>
+              <p className="mt-2 text-lg font-semibold text-white">
+                fast replies during shop hours
+              </p>
+            </div>
+          </div>
         </div>
       </div>
     </section>

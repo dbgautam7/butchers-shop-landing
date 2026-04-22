@@ -1,0 +1,23 @@
+<svg width="900" height="700" viewBox="0 0 900 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="700" rx="48" fill="#1B110F"/>
+  <circle cx="727" cy="135" r="138" fill="#C4632A" fill-opacity="0.28"/>
+  <circle cx="146" cy="604" r="164" fill="#F2C078" fill-opacity="0.14"/>
+  <rect x="82" y="98" width="736" height="504" rx="36" fill="url(#paint0_linear_22_11)"/>
+  <path d="M286 394C286 318.889 346.889 258 422 258H462C537.111 258 598 318.889 598 394V430C598 505.111 537.111 566 462 566H422C346.889 566 286 505.111 286 430V394Z" fill="#F7E2D0"/>
+  <path d="M415.5 264C438.42 264 457 245.42 457 222.5C457 199.58 438.42 181 415.5 181C392.58 181 374 199.58 374 222.5C374 245.42 392.58 264 415.5 264Z" fill="#F7E2D0"/>
+  <path d="M517.971 314.915C550.802 314.915 577.42 288.297 577.42 255.466C577.42 222.635 550.802 196.017 517.971 196.017C485.14 196.017 458.522 222.635 458.522 255.466C458.522 288.297 485.14 314.915 517.971 314.915Z" fill="#F7E2D0"/>
+  <circle cx="529" cy="246" r="10" fill="#1B110F"/>
+  <path d="M567 257L611 269L567 281V257Z" fill="#C4632A"/>
+  <path d="M440 399C440 370.281 463.281 347 492 347H555C583.719 347 607 370.281 607 399V423C607 451.719 583.719 475 555 475H492C463.281 475 440 451.719 440 423V399Z" fill="#E4B08C"/>
+  <path d="M278 412C278 371.131 311.131 338 352 338H429V474H352C311.131 474 278 440.869 278 400V412Z" fill="#EBC2A5"/>
+  <path d="M347 506C370.196 506 389 487.196 389 464C389 440.804 370.196 422 347 422C323.804 422 305 440.804 305 464C305 487.196 323.804 506 347 506Z" fill="#F7E2D0"/>
+  <path d="M538 522C561.196 522 580 503.196 580 480C580 456.804 561.196 438 538 438C514.804 438 496 456.804 496 480C496 503.196 514.804 522 538 522Z" fill="#F7E2D0"/>
+  <text x="132" y="165" fill="#FFF5EC" font-family="Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="6">CHICKEN</text>
+  <text x="132" y="212" fill="#E0C9BC" font-family="Arial, sans-serif" font-size="22" letter-spacing="2">Fresh-cut favorites for grills and curries</text>
+  <defs>
+    <linearGradient id="paint0_linear_22_11" x1="82" y1="98" x2="818" y2="602" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2E1A16"/>
+      <stop offset="1" stop-color="#45241A"/>
+    </linearGradient>
+  </defs>
+</svg>

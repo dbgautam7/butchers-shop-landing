@@ -1,57 +1,112 @@
 import { aboutUsData } from "@/data/about";
 
+const processSteps = [
+  {
+    title: "Source carefully",
+    description:
+      "We prioritize dependable local supply and standards we can stand behind.",
+  },
+  {
+    title: "Cut to order",
+    description:
+      "From curry-size pieces to boneless prep, we tailor the cut for the dish.",
+  },
+  {
+    title: "Pack for freshness",
+    description:
+      "Orders are packed neatly for transport, storage, and same-day cooking.",
+  },
+];
+
 const About = () => {
   return (
-    <section className="bg-gradient-to-r from-neutral-100 to-white py-20 px-4">
-      <div className="max-w-7xl mx-auto">
-        <h2 className="text-4xl font-bold text-center mb-12 text-neutral-800">
-          About Us
-        </h2>
+    <section id="about" className="pt-0">
+      <div className="site-shell">
+        <div className="feature-frame">
+          <div className="grid gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:items-start">
+            <div>
+              <span className="eyebrow text-kicker-light">
+                why customers stay
+              </span>
+              <h2 className="section-title text-white">
+                We built the shop around trust, not just transactions.
+              </h2>
+              <p className="text-body-light mt-5 max-w-2xl text-base leading-8">
+                Since 2020, Butcher&apos;s Shop has served homes that want
+                cleaner prep, better product quality, and people behind the
+                counter who know what they&apos;re recommending.
+              </p>
 
-        <div className="grid md:grid-cols-2 gap-10 lg:gap-20 items-start">
-          {/* Our Story */}
-          <div className="bg-white p-8 rounded-xl shadow-xl transition-shadow duration-300 hover:shadow-2xl">
-            <h3 className="text-2xl font-semibold mb-4 text-indigo-600">
-              Our Story
-            </h3>
-            <p className="text-neutral-700 leading-relaxed">
-              Established in 2020, The Butchers Shop has been serving the
-              community with the freshest meats, eggs, and seafood. Our team is
-              passionate about quality and customer satisfaction, ensuring every
-              product meets the highest standards from farm to table. We are
-              committed to ethical and sustainable sourcing to bring you the
-              best.
-            </p>
-          </div>
+              <div className="mt-8 grid gap-4 sm:grid-cols-3">
+                <div className="rounded-[1.6rem] border border-white/10 bg-white/5 p-5">
+                  <p className="text-3xl font-black text-white">2020</p>
+                  <p className="text-meta-light mt-2 text-sm">
+                    serving families since
+                  </p>
+                </div>
+                <div className="rounded-[1.6rem] border border-white/10 bg-white/5 p-5">
+                  <p className="text-3xl font-black text-white">Custom</p>
+                  <p className="text-meta-light mt-2 text-sm">
+                    cut styles on request
+                  </p>
+                </div>
+                <div className="rounded-[1.6rem] border border-white/10 bg-white/5 p-5">
+                  <p className="text-3xl font-black text-white">Daily</p>
+                  <p className="text-meta-light mt-2 text-sm">
+                    fresh stock rotation
+                  </p>
+                </div>
+              </div>
 
-          {/* Why Choose Us */}
-          <div className="bg-white p-8 rounded-xl shadow-xl transition-shadow duration-300 hover:shadow-2xl">
-            <h3 className="text-2xl font-semibold mb-4 text-indigo-600">
-              Why Choose Us?
-            </h3>
-            <ul className="space-y-4 text-neutral-700">
-              {aboutUsData.map((point, index) => {
-                return (
-                  <li key={index} className="flex items-start">
-                    <span className="text-indigo-500 mr-3 mt-1">
-                      <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        className="h-5 w-5"
-                        viewBox="0 0 20 20"
-                        fill="currentColor"
-                      >
-                        <path
-                          fillRule="evenodd"
-                          d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
-                          clipRule="evenodd"
-                        />
-                      </svg>
+              <div className="mt-10 grid gap-4">
+                {processSteps.map((step, index) => (
+                  <div
+                    key={step.title}
+                    className="flex gap-4 rounded-[1.5rem] border border-white/10 bg-white/5 p-5"
+                  >
+                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-amber-300 to-orange-500 font-bold text-stone-950">
+                      0{index + 1}
                     </span>
-                    <span>{point}</span>
-                  </li>
-                );
-              })}
-            </ul>
+                    <div>
+                      <h3 className="text-lg font-semibold text-white">
+                        {step.title}
+                      </h3>
+                      <p className="text-body-light mt-2 text-sm leading-7">
+                        {step.description}
+                      </p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <div className="rounded-[2rem] border border-white/10 bg-white/5 p-6 backdrop-blur">
+              <div className="mb-6 flex items-center justify-between gap-4 border-b border-white/10 pb-5">
+                <div>
+                  <p className="text-meta-light text-xs uppercase tracking-[0.28em]">
+                    what makes us different
+                  </p>
+                  <h3 className="mt-2 font-serif text-3xl text-white">
+                    Better than a basic meat counter
+                  </h3>
+                </div>
+                <span className="rounded-full border border-amber-300/30 bg-amber-300/10 px-4 py-2 text-xs uppercase tracking-[0.24em] text-amber-200">
+                  trusted local shop
+                </span>
+              </div>
+
+              <div className="grid gap-3 sm:grid-cols-2">
+                {aboutUsData.map((point) => (
+                  <div
+                    key={point}
+                    className="text-body-light rounded-[1.3rem] border border-white/10 bg-[#221513] p-4 text-sm leading-7"
+                  >
+                    <span className="mr-2 text-amber-300">+</span>
+                    {point}
+                  </div>
+                ))}
+              </div>
+            </div>
           </div>
         </div>
       </div>

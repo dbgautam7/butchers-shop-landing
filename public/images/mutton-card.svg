@@ -1,0 +1,25 @@
+<svg width="900" height="700" viewBox="0 0 900 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="700" rx="48" fill="#171111"/>
+  <circle cx="162" cy="130" r="128" fill="#F2C078" fill-opacity="0.18"/>
+  <circle cx="742" cy="576" r="154" fill="#9B4C1F" fill-opacity="0.22"/>
+  <rect x="82" y="98" width="736" height="504" rx="36" fill="url(#paint0_linear_22_20)"/>
+  <path d="M311 404C311 332.203 369.203 274 441 274H492C563.797 274 622 332.203 622 404V430C622 501.797 563.797 560 492 560H441C369.203 560 311 501.797 311 430V404Z" fill="#F4E5DA"/>
+  <circle cx="378" cy="267" r="64" fill="#F4E5DA"/>
+  <circle cx="560" cy="267" r="64" fill="#F4E5DA"/>
+  <circle cx="408" cy="268" r="34" fill="#171111"/>
+  <circle cx="530" cy="268" r="34" fill="#171111"/>
+  <rect x="391" y="259" width="156" height="128" rx="64" fill="#F4E5DA"/>
+  <circle cx="448" cy="403" r="25" fill="#D9B29A"/>
+  <circle cx="516" cy="403" r="25" fill="#D9B29A"/>
+  <rect x="377" y="432" width="197" height="68" rx="34" fill="#E1BEA9"/>
+  <rect x="347" y="515" width="48" height="70" rx="24" fill="#F4E5DA"/>
+  <rect x="548" y="515" width="48" height="70" rx="24" fill="#F4E5DA"/>
+  <text x="132" y="165" fill="#FFF5EC" font-family="Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="6">MUTTON</text>
+  <text x="132" y="212" fill="#D8C7BE" font-family="Arial, sans-serif" font-size="22" letter-spacing="2">Rich cuts for roasting, grilling, and slow cooking</text>
+  <defs>
+    <linearGradient id="paint0_linear_22_20" x1="82" y1="98" x2="818" y2="602" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#221615"/>
+      <stop offset="1" stop-color="#3B221D"/>
+    </linearGradient>
+  </defs>
+</svg>

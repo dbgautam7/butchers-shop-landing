@@ -1,43 +1,162 @@
-import React from "react";
+import Image from "next/image";
+
+const highlights = [
+  "Farm-fresh chicken and mutton",
+  "Custom cuts prepared to order",
+  "Same-day pickup and delivery options",
+];
+
+const stats = [
+  { value: "5k+", label: "happy family orders" },
+  { value: "100%", label: "fresh-cut daily" },
+  { value: "7 days", label: "a week availability" },
+];
 
 const Header = () => {
   return (
-    <header className="relative w-full h-screen flex items-center justify-center p-4">
-      <div className="absolute inset-0 bg-cover bg-center bg-[#4f46e5]">
-        <div className="absolute inset-0 bg-black opacity-50"></div>
-      </div>
-      <div className="absolute top-8 left-8 z-20 flex items-center space-x-2">
-        <svg
-          xmlns="http://www.w3.org/2000/svg"
-          className="h-10 w-10 text-white"
-          viewBox="0 0 24 24"
-          fill="currentColor"
-        >
-          <path d="M21.188 8.019c-1.428-1.428-3.085-2.228-4.73-2.228-.621 0-1.229.124-1.79.362-2.126.903-4.321-1.056-5.836-3.267-1.127-1.636-2.502-1.928-4.01-1.246-1.508.682-2.457 2.062-2.001 3.51.456 1.447 1.831 2.368 3.518 2.067 1.423-.25 2.509.673 3.011 2.058.502 1.385.111 2.822-1.077 3.869-1.328 1.155-2.228 2.571-2.91 4.145-.681 1.574-.962 3.255-.785 4.896.177 1.64.673 3.245 1.574 4.708.902 1.463 2.058 2.721 3.491 3.635 1.433.914 2.898 1.428 4.385 1.527 1.488.1 2.91-.077 4.218-.545 1.308-.468 2.454-1.282 3.391-2.417.937-1.135 1.602-2.522 1.996-4.045.394-1.523.447-3.13-.153-4.636-.6-1.506-1.656-2.829-2.898-3.834-1.242-1.006-2.618-1.748-4.01-2.193-1.392-.444-2.79-.62-4.145-.521-.77.054-1.5.215-2.186.476.666-1.011 1.258-2.016 1.777-3.044.519-1.028.937-2.046 1.257-3.056.32-1.011.516-1.996.64-2.98.125-.985.176-1.968.151-2.946-.025-.978-.151-1.944-.377-2.883-.226-.939-.553-1.849-.982-2.709-.429-.86-.967-1.655-1.583-2.368-1.564 1.292-2.893 2.768-3.957 4.29-1.064 1.522-1.879 3.051-2.441 4.606-.563 1.554-.888 3.125-.973 4.685-.085 1.56.096 3.094.521 4.59.424 1.496.994 2.915 1.777 4.24.783 1.325 1.714 2.553 2.79 3.635 1.077 1.082 2.274 2.016 3.593 2.799 1.32 0 2.535-.297 3.64-.845 1.105-.548 2.091-1.353 2.951-2.396.86-1.043 1.58-2.285 2.158-3.705.578-1.42.923-3.003.923-4.654 0-.177.01-.354-.01-.527z" />
-        </svg>
-      </div>
+    <header className="relative overflow-hidden border-b border-white/10">
+      <div className="site-shell relative z-10">
+        <nav className="sticky top-0 z-30 mx-auto mt-4 flex w-full max-w-7xl items-center justify-between rounded-full border border-white/10 bg-[rgba(20,12,10,0.66)] px-4 py-3 shadow-[0_20px_60px_rgba(0,0,0,0.28)] backdrop-blur md:px-6">
+          <a className="flex items-center gap-3">
+            <span className="flex h-11 w-11 items-center justify-center rounded-full border border-amber-300/40 bg-gradient-to-br from-amber-300 to-orange-500 text-sm font-black uppercase tracking-[0.3em] text-stone-950">
+              BS
+            </span>
+            <div>
+              <p className="font-serif text-lg text-white">
+                Butcher&apos;s Shop
+              </p>
+              <p className="text-meta-light text-xs uppercase tracking-[0.3em]">
+                Fresh cuts daily
+              </p>
+            </div>
+          </a>
 
-      <div className="relative z-10 text-center text-white">
-        <h1 className="text-5xl md:text-7xl font-bold tracking-tight mb-4 drop-shadow-lg">
-          Butcher&apos;s Shop
-        </h1>
-        <p className="text-lg md:text-xl font-light drop-shadow-lg max-w-2xl mx-auto">
-          Experience the difference that premium quality and traditional
-          craftsmanship make. We source the finest meats for the perfect meal.
-        </p>
-        <a
-          onClick={(e) => {
-            e.preventDefault();
-            const productsSection = document.getElementById("products");
-            if (productsSection) {
-              productsSection.scrollIntoView({ behavior: "smooth" });
-            }
-          }}
-          href="#products"
-          className="mt-8 inline-block px-8 py-4 bg-indigo-600 hover:bg-indigo-700 text-white font-semibold rounded-full shadow-lg transition duration-300 transform hover:scale-105"
-        >
-          Explore Our Selection
-        </a>
+          <div className="text-body-light hidden items-center gap-6 text-sm md:flex">
+            <a href="#products" className="nav-link">
+              Selection
+            </a>
+            <a href="#about" className="nav-link">
+              Why us
+            </a>
+            <a href="#contact" className="nav-link">
+              Contact
+            </a>
+          </div>
+
+          <a href="tel:+9779869794612" className="button-secondary text-sm">
+            Call now
+          </a>
+        </nav>
+
+        <div className="relative grid min-h-[calc(100vh-1rem)] items-center gap-14 py-10 md:py-14 lg:grid-cols-[1.08fr_0.92fr] lg:gap-10 lg:py-20">
+          <div className="max-w-2xl">
+            <span className="eyebrow reveal">
+              premium butcher shop in your neighborhood
+            </span>
+            <h1 className="hero-title reveal reveal-delay-1">
+              Rich flavor, clean cuts, and a storefront that feels worth the
+              trip.
+            </h1>
+            <p className="hero-copy reveal reveal-delay-2">
+              We prepare fresh chicken, mutton, eggs, and specialty orders with
+              the kind of care that turns a quick purchase into a trusted weekly
+              ritual.
+            </p>
+
+            <div className="mt-8 flex flex-col gap-4 sm:flex-row reveal reveal-delay-3">
+              <a href="#products" className="button-primary">
+                Explore premium cuts
+              </a>
+              <a href="#contact" className="button-secondary">
+                Order on WhatsApp
+              </a>
+            </div>
+
+            <ul className="text-body-light mt-10 grid gap-3 text-sm sm:grid-cols-3 reveal reveal-delay-4">
+              {highlights.map((item) => (
+                <li
+                  key={item}
+                  className="rounded-2xl border border-white/10 bg-white/5 px-4 py-3 backdrop-blur"
+                >
+                  {item}
+                </li>
+              ))}
+            </ul>
+
+            <div className="mt-10 grid gap-4 sm:grid-cols-3 reveal reveal-delay-5">
+              {stats.map((stat) => (
+                <div
+                  key={stat.label}
+                  className="rounded-[1.8rem] border border-white/10 bg-gradient-to-b from-white/10 to-white/0 p-5"
+                >
+                  <p className="text-3xl font-black text-white">{stat.value}</p>
+                  <p className="text-meta-light mt-1 text-sm">{stat.label}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div className="relative reveal reveal-delay-2">
+            <div className="absolute -right-8 top-10 hidden h-28 w-28 rounded-full bg-orange-500/25 blur-3xl lg:block" />
+            <div className="absolute -left-10 bottom-10 hidden h-28 w-28 rounded-full bg-amber-200/20 blur-3xl lg:block" />
+
+            <div className="hero-card">
+              <div className="relative overflow-hidden rounded-[2rem] border border-white/10 bg-[#1e120f] p-3 shadow-[0_30px_90px_rgba(0,0,0,0.4)]">
+                <div className="relative overflow-hidden rounded-[1.6rem]">
+                  <Image
+                    src="/images/chicken.jpg"
+                    alt="Fresh butcher selection"
+                    width={900}
+                    height={1100}
+                    priority
+                    className="h-[26rem] w-full object-cover object-center md:h-[34rem]"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#1a0f0d] via-[#1a0f0d]/10 to-transparent" />
+                  <div className="absolute left-5 top-5 rounded-full border border-white/15 bg-black/25 px-4 py-2 text-xs uppercase tracking-[0.3em] text-[#fff5ec] backdrop-blur">
+                    Since 2020
+                  </div>
+                  <div className="absolute bottom-5 left-5 right-5 grid gap-3 sm:grid-cols-[1fr_auto]">
+                    <div className="rounded-[1.4rem] border border-white/10 bg-[rgba(18,10,8,0.76)] p-4 backdrop-blur">
+                      <p className="text-xs uppercase tracking-[0.24em] text-amber-200">
+                        Today&apos;s promise
+                      </p>
+                      <p className="mt-2 text-lg font-semibold text-white">
+                        Freshly cut, neatly packed, and ready before your meal
+                        prep starts.
+                      </p>
+                    </div>
+                    <div className="rounded-[1.4rem] border border-white/10 bg-[rgba(18,10,8,0.82)] p-4 text-left backdrop-blur">
+                      <p className="text-meta-light text-xs uppercase tracking-[0.24em]">
+                        Open hours
+                      </p>
+                      <p className="mt-2 text-lg font-semibold text-white">
+                        7:00 AM - 8:00 PM
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div className="floating-note floating-note-top">
+                <span className="text-meta-light text-xs uppercase tracking-[0.26em]">
+                  weekly bestseller
+                </span>
+                <p className="mt-2 text-base font-semibold text-white">
+                  Boneless chicken prepared for quick curries and grills.
+                </p>
+              </div>
+
+              <div className="floating-note floating-note-bottom">
+                <span className="text-meta-light text-xs uppercase tracking-[0.26em]">
+                  ready for delivery
+                </span>
+                <p className="mt-2 text-base font-semibold text-white">
+                  Order by phone or WhatsApp and pick your preferred cut size.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </header>
   );
